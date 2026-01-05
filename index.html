@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Professional Photo Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>📸 Photo Gallery</h1>
+    <p>Capture • Upload • Retrieve • Download</p>
+</header>
+
+<main class="container">
+
+    <!-- Camera -->
+    <section class="card">
+        <h2>Camera Capture</h2>
+        <video id="video" autoplay></video>
+
+        <div class="actions">
+            <button onclick="startCamera()">Start Camera</button>
+            <button class="primary" onclick="capturePhoto()">Capture Photo</button>
+        </div>
+
+        <canvas id="canvas"></canvas>
+    </section>
+
+    <!-- Upload -->
+    <section class="card">
+        <h2>Upload Image</h2>
+        <input type="file" accept="image/*" onchange="uploadImage(event)">
+    </section>
+
+    <!-- Retrieve -->
+    <section class="card center">
+        <button class="retrieve" onclick="loadImages()">📂 Retrieve Images</button>
+    </section>
+
+    <!-- Gallery -->
+    <section class="card">
+        <h2>Gallery</h2>
+        <div id="gallery"></div>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 Photo Gallery Web App</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
